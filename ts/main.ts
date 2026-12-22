@@ -13,8 +13,7 @@ function getPreferredTheme(): string {
 function setTheme(theme: string): void {
     html.setAttribute('data-theme', theme);
     localStorage.setItem('theme', theme);
-    const icon = themeToggle.querySelector('.theme-toggle__icon') as HTMLElement;
-    icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+    themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
 }
 
 setTheme(getPreferredTheme());
@@ -37,13 +36,15 @@ const hamburger = document.getElementById('hamburger') as HTMLButtonElement;
 const navLinks = document.getElementById('nav-links') as HTMLElement;
 
 hamburger.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+    const isOpen = navLinks.classList.toggle('active');
+    hamburger.setAttribute('aria-expanded', String(isOpen));
 });
 
 // Close menu on link click
 navLinks.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
         navLinks.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
     });
 });
 
@@ -55,27 +56,6 @@ window.addEventListener('scroll', () => {
     navbar.classList.toggle('navbar--scrolled', window.scrollY > 50);
 });
 
-// ============================================
-// Scroll Reveal Animation
-// ============================================
-const observerOptions: IntersectionObserverInit = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
-
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('revealed');
-        } else {
-            entry.target.classList.remove('revealed');
-        }
-    });
-}, observerOptions);
-
-document.querySelectorAll('.reveal').forEach(el => {
-    observer.observe(el);
-});
 
 // ============================================
 // Active Nav Link on Scroll

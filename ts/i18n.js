@@ -24,6 +24,16 @@ function applyLang(lang) {
             el.placeholder = text;
         }
     });
+    document.querySelectorAll('[data-src-es]').forEach(el => {
+        const src = el.getAttribute(`data-src-${lang}`);
+        if (src)
+            el.src = src;
+    });
+    document.querySelectorAll('[data-es-value]').forEach(el => {
+        const value = el.getAttribute(`data-${lang}-value`);
+        if (value)
+            el.value = value;
+    });
     const label = document.querySelector('.lang-toggle__label');
     if (label)
         label.textContent = lang.toUpperCase();

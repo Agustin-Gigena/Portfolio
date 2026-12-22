@@ -1,60 +1,278 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-06-22T00:00:00.000Z",
+  "generatedAt": "2026-12-22T20:15:00.000Z",
   "title": "Design System: Portfolio Agustin Gigena",
   "extensions": {
     "colorMeta": {
-      "senal": {
+      "violet-signal": {
         "role": "primary",
-        "displayName": "Señal",
-        "canonical": "oklch(55% 0.18 265)",
-        "tonalRamp": ["oklch(25% 0.18 265)", "oklch(35% 0.18 265)", "oklch(45% 0.18 265)", "oklch(55% 0.18 265)", "oklch(65% 0.18 265)", "oklch(75% 0.16 265)", "oklch(85% 0.12 265)", "oklch(95% 0.06 265)"]
+        "displayName": "Violeta Señal",
+        "canonical": "#7c3aed",
+        "tonalRamp": [
+          "#2e1065",
+          "#3b1a8a",
+          "#5521b3",
+          "#6d28d9",
+          "#7c3aed",
+          "#a78bfa",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
       },
-      "senal-profunda": {
+      "violet-signal-bright": {
+        "role": "primary",
+        "displayName": "Violeta Señal Bright",
+        "canonical": "#a78bfa",
+        "tonalRamp": [
+          "#2e1065",
+          "#3b1a8a",
+          "#5521b3",
+          "#7c3aed",
+          "#a78bfa",
+          "#c4b5fd",
+          "#ddd6fe",
+          "#f5f3ff"
+        ]
+      },
+      "violet-glow": {
+        "role": "primary",
+        "displayName": "Violeta Glow",
+        "canonical": "#8b5cf6",
+        "tonalRamp": [
+          "#2e1065",
+          "#4c1d95",
+          "#5b21b6",
+          "#6d28d9",
+          "#8b5cf6",
+          "#a78bfa",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
+      },
+      "blue-secondary": {
         "role": "secondary",
-        "displayName": "Señal-profunda",
-        "canonical": "oklch(45% 0.2 305)",
-        "tonalRamp": ["oklch(20% 0.2 305)", "oklch(30% 0.2 305)", "oklch(40% 0.2 305)", "oklch(50% 0.2 305)", "oklch(60% 0.18 305)", "oklch(70% 0.15 305)", "oklch(82% 0.1 305)", "oklch(94% 0.05 305)"]
+        "displayName": "Azul Residual",
+        "canonical": "#2563eb",
+        "tonalRamp": [
+          "#172554",
+          "#1e3a8a",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#60a5fa",
+          "#93c5fd",
+          "#dbeafe"
+        ]
       },
-      "acento-calido": {
+      "blue-secondary-bright": {
+        "role": "secondary",
+        "displayName": "Azul Residual Bright",
+        "canonical": "#3b82f6",
+        "tonalRamp": [
+          "#172554",
+          "#1e3a8a",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#60a5fa",
+          "#93c5fd",
+          "#dbeafe"
+        ]
+      },
+      "amber-tertiary": {
         "role": "tertiary",
-        "displayName": "Acento-cálido",
-        "canonical": "oklch(75% 0.15 80)",
-        "tonalRamp": ["oklch(30% 0.15 80)", "oklch(40% 0.15 80)", "oklch(55% 0.15 80)", "oklch(70% 0.15 80)", "oklch(78% 0.14 80)", "oklch(85% 0.1 80)", "oklch(92% 0.06 80)", "oklch(97% 0.03 80)"]
+        "displayName": "Ámbar Testigo",
+        "canonical": "#f59e0b",
+        "tonalRamp": [
+          "#451a03",
+          "#78350f",
+          "#b45309",
+          "#d97706",
+          "#f59e0b",
+          "#fbbf24",
+          "#fde68a",
+          "#fef3c7"
+        ]
+      },
+      "amber-bright": {
+        "role": "tertiary",
+        "displayName": "Ámbar Bright",
+        "canonical": "#fbbf24",
+        "tonalRamp": [
+          "#451a03",
+          "#78350f",
+          "#b45309",
+          "#f59e0b",
+          "#fbbf24",
+          "#fcd34d",
+          "#fde68a",
+          "#fef3c7"
+        ]
       },
       "ink": {
         "role": "neutral",
         "displayName": "Ink",
-        "canonical": "oklch(15% 0 0)",
-        "tonalRamp": ["oklch(5% 0 0)", "oklch(10% 0 0)", "oklch(15% 0 0)", "oklch(25% 0 0)", "oklch(40% 0 0)", "oklch(55% 0 0)", "oklch(72% 0 0)", "oklch(90% 0 0)"]
+        "canonical": "#1a1a1a",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#1a1a1a",
+          "#2a2a2a",
+          "#3f3f46",
+          "#666666",
+          "#999999",
+          "#d4d4d8",
+          "#f0f0f0"
+        ]
       },
-      "muted": {
+      "night": {
         "role": "neutral",
-        "displayName": "Muted",
-        "canonical": "oklch(50% 0 0)",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(25% 0 0)", "oklch(35% 0 0)", "oklch(50% 0 0)", "oklch(60% 0 0)", "oklch(70% 0 0)", "oklch(82% 0 0)", "oklch(95% 0 0)"]
+        "displayName": "Night",
+        "canonical": "#0a0a0a",
+        "tonalRamp": [
+          "#0a0a0a",
+          "#141414",
+          "#1a1a1a",
+          "#2a2a2a",
+          "#3a3a3a",
+          "#666666",
+          "#999999",
+          "#f0f0f0"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#f8f9fa",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff"
+        ]
       }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Hero name. Solo aparece una vez por página." },
-      "headline": { "displayName": "Headline", "purpose": "Títulos de sección." },
-      "body": { "displayName": "Body", "purpose": "Texto corrido, descripciones, párrafos." },
-      "mono": { "displayName": "Mono", "purpose": "Tags técnicos, fechas, código." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nombre del hero en Geist Pixel; única aparición a máxima escala."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de sección en Geist Pixel con glow violeta."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nombres de proyectos, empresas, roles y credenciales en Geist Mono."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Párrafos, listas, descripciones y campos en Geist Mono."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Fechas, etiquetas de formulario, metadata y estados en Geist Mono uppercase."
+      }
     },
     "shadows": [
-      { "name": "card-hover", "value": "0 8px 24px rgba(0,0,0,0.15)", "purpose": "Elevación de tarjeta en hover." },
-      { "name": "btn-hover", "value": "0 4px 16px rgba(37,99,235,0.3)", "purpose": "Sombra de botón primario en hover." },
-      { "name": "link-hover", "value": "0 4px 12px rgba(0,0,0,0.08)", "purpose": "Sombra de link de contacto en hover." },
-      { "name": "hero-photo", "value": "0 8px 32px rgba(0,0,0,0.08)", "purpose": "Sombra estructural de la foto de perfil." }
+      {
+        "name": "glow-soft",
+        "value": "0 0 14px rgba(139,92,246,0.12)",
+        "purpose": "Resplandor de reposo en tarjetas de proyecto."
+      },
+      {
+        "name": "glow-panel",
+        "value": "0 0 16px rgba(139,92,246,0.24), 0 0 42px rgba(139,92,246,0.14), inset 0 0 22px rgba(139,92,246,0.08)",
+        "purpose": "Halo de paneles: perfil, formulario, certificación y métricas."
+      },
+      {
+        "name": "glow-card",
+        "value": "0 0 0 1px rgba(139,92,246,0.72), 0 0 18px rgba(139,92,246,0.36), 0 0 42px rgba(139,92,246,0.2)",
+        "purpose": "Hover de tarjeta de proyecto."
+      },
+      {
+        "name": "glow-card-featured",
+        "value": "0 0 18px rgba(139,92,246,0.36), 0 0 46px rgba(139,92,246,0.2), inset 0 0 24px rgba(139,92,246,0.08)",
+        "purpose": "Tarjeta destacada JumpVoice en reposo."
+      },
+      {
+        "name": "glow-button",
+        "value": "0 0 6px rgba(139,92,246,0.78), 0 0 20px rgba(139,92,246,0.45), inset 0 0 10px rgba(255,255,255,0.18)",
+        "purpose": "CTA primario y envío de formulario."
+      },
+      {
+        "name": "glow-accent",
+        "value": "0 0 6px rgba(139,92,246,0.75), 0 0 18px rgba(139,92,246,0.42)",
+        "purpose": "Foco, iconos, valores y marcas."
+      },
+      {
+        "name": "glow-warm",
+        "value": "0 0 6px rgba(251,191,36,0.65), 0 0 16px rgba(251,191,36,0.32)",
+        "purpose": "Resplandor ámbar de fechas."
+      },
+      {
+        "name": "glow-title",
+        "value": "0 0 5px rgba(240,240,240,0.55), 0 0 18px rgba(139,92,246,0.55), 0 0 44px rgba(139,92,246,0.28)",
+        "purpose": "Text-shadow de Agustin en el hero."
+      },
+      {
+        "name": "glow-title-accent",
+        "value": "0 0 5px rgba(196,181,253,0.95), 0 0 16px rgba(139,92,246,0.85), 0 0 38px rgba(139,92,246,0.55), 0 0 74px rgba(139,92,246,0.32)",
+        "purpose": "Text-shadow de Gigena en Violeta Señal."
+      },
+      {
+        "name": "glow-heading",
+        "value": "0 0 12px rgba(139,92,246,0.58), 0 0 34px rgba(59,130,246,0.18)",
+        "purpose": "Text-shadow de títulos de sección."
+      },
+      {
+        "name": "glow-nav",
+        "value": "0 4px 24px rgba(139,92,246,0.22)",
+        "purpose": "Halo de la barra de navegación."
+      },
+      {
+        "name": "glow-filter",
+        "value": "drop-shadow(0 0 5px rgba(167,139,250,0.75))",
+        "purpose": "Iconos SVG y retrato de perfil."
+      }
     ],
     "motion": [
-      { "name": "ease-default", "value": "cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Easing estándar para transiciones de estado (hover, focus)." },
-      { "name": "ease-reveal", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Easing para entradas por scroll (reveal)." }
+      {
+        "name": "ease-default",
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "purpose": "Transiciones de hover, foco y tema."
+      },
+      {
+        "name": "transition-fast",
+        "value": "0.2s ease",
+        "purpose": "Botones, enlaces, campos e iconos."
+      },
+      {
+        "name": "transition-card",
+        "value": "0.22s ease",
+        "purpose": "Borde, glow y elevación de tarjetas."
+      }
     ],
     "breakpoints": [
-      { "name": "sm", "value": "480px" },
-      { "name": "md", "value": "768px" },
-      { "name": "lg", "value": "1200px" }
+      {
+        "name": "xl",
+        "value": "1040px"
+      },
+      {
+        "name": "lg",
+        "value": "900px"
+      },
+      {
+        "name": "md",
+        "value": "760px"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      }
     ]
   },
   "components": [
@@ -62,84 +280,121 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Botón de acción principal. Fondo Señal, texto blanco. Usado en formulario de contacto.",
-      "html": "<button class=\"ds-btn-primary\">Enviar mensaje</button>",
-      "css": ".ds-btn-primary { background: #2563eb; color: #fff; border: none; border-radius: 8px; padding: 12px 24px; font-family: Inter, sans-serif; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: background 0.2s, transform 0.2s, box-shadow 0.2s; } .ds-btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); box-shadow: 0 4px 16px rgba(37,99,235,0.3); } .ds-btn-primary:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }"
+      "description": "Acción principal en Violeta Señal con resplandor y contraste tinta/papel.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#projects\">Ver proyectos</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; padding: 13px 18px; border: 1px solid #7c3aed; border-radius: 4px; background: #7c3aed; color: #ffffff; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; line-height: 1; text-decoration: none; box-shadow: 0 0 6px rgba(139,92,246,0.78), 0 0 20px rgba(139,92,246,0.45); transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease; } .ds-btn-primary:hover { background: #6d28d9; box-shadow: 0 0 8px rgba(196,181,253,0.9), 0 0 26px rgba(139,92,246,0.6); transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 2px solid #7c3aed; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Acción secundaria con borde neón violeta y resplandor interior.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#contact\">Hablemos</a>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; padding: 13px 18px; border: 1px solid rgba(124,58,237,0.34); border-radius: 4px; background: transparent; color: #1a1a1a; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; font-weight: 500; line-height: 1; text-decoration: none; box-shadow: inset 0 0 14px rgba(124,58,237,0.08); transition: border-color .2s ease, color .2s ease, box-shadow .2s ease; } .ds-btn-ghost:hover { border-color: #7c3aed; color: #7c3aed; box-shadow: 0 0 8px rgba(124,58,237,0.38), inset 0 0 16px rgba(124,58,237,0.08); } .ds-btn-ghost:focus-visible { outline: 2px solid #7c3aed; outline-offset: 3px; }"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Etiqueta de tecnología o aptitud en Geist Mono con borde neón y resplandor.",
+      "html": "<span class=\"ds-chip\">Rust</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; padding: 4px 8px; border: 1px solid rgba(124,58,237,0.34); border-radius: 3px; background: #ede9fe; color: #5b21b6; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.2px; font-weight: 500; line-height: 1.2; text-shadow: 0 0 8px rgba(124,58,237,0.45); box-shadow: 0 0 6px rgba(124,58,237,0.1); }"
     },
     {
       "name": "Project Card",
       "kind": "card",
       "refersTo": "card",
-      "description": "Tarjeta de proyecto en la grilla. Borde sutil, sin sombra en reposo, se eleva en hover.",
-      "html": "<div class=\"ds-card\"><div class=\"ds-card-name\">RugbyEngine</div><div class=\"ds-card-desc\">Motor de juego en C# para gestión de rugby.</div><div class=\"ds-card-tags\"><span class=\"ds-tag\">C#</span><span class=\"ds-tag\">.NET</span></div><a class=\"ds-card-link\" href=\"#\">Ver en GitHub →</a></div>",
-      "css": ".ds-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; } .ds-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); border-color: #7c3aed; } .ds-card-name { font-size: 1.15rem; font-weight: 600; color: #1a1a1a; margin-bottom: 0.5rem; } .ds-card-desc { font-size: 0.9rem; color: #666; margin-bottom: 1rem; flex-grow: 1; line-height: 1.6; } .ds-card-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1rem; } .ds-tag { background: #e8f0fe; color: #1a56db; border-radius: 6px; padding: 4px 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500; transition: background 0.2s, color 0.2s, transform 0.2s; } .ds-tag:hover { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; transform: translateY(-2px); } .ds-card-link { color: #2563eb; font-size: 0.9rem; font-weight: 500; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; } .ds-card-link:hover { text-decoration: underline; }"
+      "description": "Tarjeta de proyecto con borde neón, glow al hover y link con flecha.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-head\"><span class=\"ds-mark\">RE</span><div class=\"ds-card-name\">RugbyEngine</div></div><p class=\"ds-card-desc\">Motor de gestión de rugby en C# con base de datos relacional.</p><div class=\"ds-card-tags\"><span class=\"ds-chip\">C#</span><span class=\"ds-chip\">.NET</span></div><a class=\"ds-card-link\" href=\"#\">Ver en GitHub</a></article>",
+      "css": ".ds-card { display: flex; flex-direction: column; padding: 18px 18px 18px; border: 1px solid rgba(124,58,237,0.18); border-radius: 5px; background: #ffffff; box-shadow: 0 0 10px rgba(124,58,237,0.06); transition: border-color .22s ease, box-shadow .22s ease, transform .22s ease; } .ds-card:hover { border-color: #7c3aed; box-shadow: 0 0 0 1px rgba(124,58,237,0.45), 0 0 18px rgba(124,58,237,0.14); transform: translateY(-2px); } .ds-card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; } .ds-mark { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid rgba(124,58,237,0.34); border-radius: 3px; background: #f8f9fa; color: #5b21b6; font-family: 'Geist Mono', monospace; font-size: 9px; font-weight: 600; } .ds-card-name { color: #1a1a1a; font-family: 'Geist Mono', monospace; font-size: 15px; font-weight: 600; } .ds-card-desc { flex: 1; margin: 0 0 16px; color: #666666; font-family: 'Geist Mono', monospace; font-size: 12.5px; line-height: 1.7; } .ds-card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; } .ds-card-link { padding-top: 14px; border-top: 1px solid #e5e7eb; color: #7c3aed; font-family: 'Geist Mono', monospace; font-size: 11.5px; font-weight: 500; text-decoration: none; text-shadow: 0 0 8px rgba(124,58,237,0.45); }"
     },
     {
       "name": "Input Field",
       "kind": "input",
       "refersTo": "input",
-      "description": "Campo de texto de formulario. Fondo secundario, borde sutil, focus en Señal.",
-      "html": "<div class=\"ds-input-group\"><label class=\"ds-label\">Email</label><input class=\"ds-input\" type=\"email\" placeholder=\"tu@email.com\"></div>",
-      "css": ".ds-input-group { display: flex; flex-direction: column; gap: 0.4rem; } .ds-label { font-size: 0.85rem; font-weight: 600; color: #1a1a1a; } .ds-input { padding: 12px 16px; border: 1px solid #e5e7eb; border-radius: 8px; background: #f8f9fa; color: #1a1a1a; font-family: Inter, sans-serif; font-size: 0.95rem; transition: border-color 0.2s; } .ds-input:focus { outline: none; border-color: #2563eb; } .ds-input::placeholder { color: #666; }"
+      "description": "Campo de contacto con borde neón tenue y glow al foco.",
+      "html": "<label class=\"ds-field\"><span>Email</span><input class=\"ds-input\" type=\"email\" placeholder=\"tu@email.com\"></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: 'Geist Mono', monospace; font-size: 11.2px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: #666666; } .ds-input { width: 100%; padding: 12px 14px; border: 1px solid rgba(124,58,237,0.18); border-radius: 4px; background: #ffffff; box-shadow: inset 0 0 10px rgba(124,58,237,0.08); color: #1a1a1a; font-family: 'Geist Mono', monospace; font-size: 13px; line-height: 1.5; text-transform: none; letter-spacing: 0; } .ds-input::placeholder { color: #666666; } .ds-input:focus { outline: 2px solid #7c3aed; outline-offset: 3px; border-color: #7c3aed; box-shadow: 0 0 6px rgba(124,58,237,0.26), inset 0 0 12px rgba(124,58,237,0.08); }"
     },
     {
-      "name": "Navbar",
-      "kind": "nav",
-      "refersTo": "nav-link",
-      "description": "Barra de navegación fija con backdrop blur. Logo, links, toggle de tema y menú hamburguesa en mobile.",
-      "html": "<nav class=\"ds-nav\"><div class=\"ds-nav-inner\"><a class=\"ds-logo\" href=\"#\">Agustin Gigena</a><div class=\"ds-nav-links\"><a class=\"ds-nav-link active\" href=\"#\">Sobre mí</a><a class=\"ds-nav-link\" href=\"#\">Experiencia</a><a class=\"ds-nav-link\" href=\"#\">Skills</a></div></div></nav>",
-      "css": ".ds-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid #e5e7eb; } .ds-nav-inner { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; } .ds-logo { font-size: 1.25rem; font-weight: 700; color: #1a1a1a; text-decoration: none; } .ds-nav-links { display: flex; gap: 2rem; } .ds-nav-link { color: #666; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.2s; position: relative; } .ds-nav-link:hover, .ds-nav-link.active { color: #2563eb; } .ds-nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: linear-gradient(135deg, #2563eb, #7c3aed); transition: width 0.2s; } .ds-nav-link:hover::after, .ds-nav-link.active::after { width: 100%; } .ds-nav-link.active { color: #2563eb; }"
-    },
-    {
-      "name": "Stat Counter",
-      "kind": "card",
-      "refersTo": "card",
-      "description": "Métrica destacada con número animado y label. Cuadrícula de 4 en desktop, 2 en tablet.",
-      "html": "<div class=\"ds-stat\"><div class=\"ds-stat-number\">4+</div><div class=\"ds-stat-label\">Años de experiencia</div></div>",
-      "css": ".ds-stat { text-align: center; padding: 2rem 1.5rem; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; } .ds-stat:hover { border-color: #7c3aed; box-shadow: 0 8px 24px rgba(0,0,0,0.15); transform: translateY(-2px); } .ds-stat-number { font-size: 2.5rem; font-weight: 700; color: #2563eb; line-height: 1; margin-bottom: 0.5rem; } .ds-stat-label { color: #666; font-size: 0.9rem; font-weight: 500; }"
-    },
-    {
-      "name": "Timeline Item",
+      "name": "Icon Control",
       "kind": "custom",
-      "refersTo": "card",
-      "description": "Elemento de línea de tiempo con fecha, empresa, rol y lista de logros.",
-      "html": "<div class=\"ds-timeline-item\"><div class=\"ds-timeline-date\">2024 — Presente</div><div class=\"ds-timeline-company\">Alephoo</div><div class=\"ds-timeline-role\">Desarrollador de Soluciones</div><ul class=\"ds-timeline-list\"><li>Lideré el equipo de soporte técnico avanzado</li></ul></div>",
-      "css": ".ds-timeline-item { position: relative; padding-bottom: 3rem; padding-left: 2rem; } .ds-timeline-item::before { content: ''; position: absolute; left: -32px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: linear-gradient(135deg, #2563eb, #7c3aed); border: 3px solid #fff; } .ds-timeline-date { font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: #f59e0b; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; } .ds-timeline-company { font-size: 1.2rem; font-weight: 700; color: #1a1a1a; margin-bottom: 0.25rem; } .ds-timeline-role { font-size: 1rem; color: #666; margin-bottom: 1rem; } .ds-timeline-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; } .ds-timeline-list li { color: #666; font-size: 0.95rem; padding-left: 1.2rem; position: relative; } .ds-timeline-list li::before { content: '→'; position: absolute; left: 0; color: #2563eb; }"
+      "refersTo": "icon-button",
+      "description": "Botón cuadrado de tema/idioma en la barra superior con borde y glow violeta.",
+      "html": "<button class=\"ds-icon-btn\" type=\"button\" aria-label=\"Cambiar tema\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/></svg></button>",
+      "css": ".ds-icon-btn { width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(124,58,237,0.34); border-radius: 4px; background: transparent; color: #7c3aed; box-shadow: 0 0 6px rgba(124,58,237,0.1); cursor: pointer; transition: border-color .2s ease, background-color .2s ease, box-shadow .2s ease; } .ds-icon-btn:hover { border-color: #7c3aed; background: rgba(124,58,237,0.08); box-shadow: 0 0 6px rgba(124,58,237,0.26), 0 0 14px rgba(124,58,237,0.14); } .ds-icon-btn:focus-visible { outline: 2px solid #7c3aed; outline-offset: 3px; }"
     }
   ],
   "narrative": {
-    "northStar": "La Consola Oscura",
-    "overview": "El portfolio se concibe como una terminal abierta: fondo oscuro como canvas, señales de color que transmiten información, tipografía precisa. Cada elemento está donde tiene que estar porque su función lo exige, no porque ocupe espacio. El modo claro es el turno diurno: mismo rigor, fondo más luminoso, misma intensidad de señal.\n\nEl sistema rechaza explícitamente: portfolios template, glorificación decorativa (glassmorphism, gradientes sin propósito, sombras expansivas), layouts que esconden la información detrás de adornos. La deuda técnica visual no se perdona: si un elemento no comunica expertise, sobra.",
+    "northStar": "El Directorio Neón",
+    "overview": "El portfolio se comporta como un directorio técnico de una sola página: la misma claridad de catálogo de itsfree.dev — barra fija de tres columnas, retícula de proyectos, filas de datos, bordes de 1px y etiquetas // — traducida a una terminal editorial violeta. El visitante no entra a una landing decorativa: entra a un índice curado de evidencia profesional. La paleta actual toma el violeta como señal principal y deja el azul apenas como profundidad secundaria; el ámbar queda reservado para metadata temporal. El neón no es un adorno genérico: es la firma pedida explícitamente para esta iteración, aplicada con disciplina sobre acciones, bordes estructurales, títulos display y chips, nunca sobre párrafos de lectura. El sistema rechaza el template de portfolio, el glassmorphism, las tarjetas con sombras suaves y la tipografía sans genérica. Geist Pixel se reserva para el nombre y los títulos de sección; Geist Mono carga todo el cuerpo, controles y metadata para conservar el aire de terminal.",
     "keyCharacteristics": [
-      "Alto contraste en ambos modos (oscuro como lienzo principal, claro como alternancia)",
-      "Paleta de tres acentos con roles definidos (Señal, Señal-profunda, Acento-cálido)",
-      "Interacciones sólidas y predecibles — el hover no sorprende, confirma",
-      "Elevación híbrida: superficies planas en reposo, sombra suave al interactuar",
-      "Sin texto gradiente, sin glassmorphism, sin bordes decorativos laterales"
+      "Lienzo oscuro #0a0a0a como modo principal y alternancia clara #ffffff con la misma gramática.",
+      "Violeta como señal primaria (botones, enlaces, foco, números y neón); azul solo como profundidad residual; ámbar solo para fechas y metadata.",
+      "Geist Pixel en display y títulos; Geist Mono variable en cuerpo, controles, etiquetas y chips.",
+      "Bordes de 1px, radios de 3–5px y separadores de sección con gradiente neón violeta.",
+      "Sin sombras neutras ni scroll reveal: el movimiento vive en transiciones cortas y en el resplandor estable del sistema."
     ],
     "rules": [
-      { "name": "La Regla de Señal", "body": "El acento azul aparece solo en elementos con los que se interactúa o que comunican información primaria. No se usa como relleno decorativo, fondo de sección, o borde lateral. Su presencia es siempre intencional.", "section": "colors" },
-      { "name": "La Regla de la Señal Visual", "body": "Inter es la única voz. No se introducen segundas familias sans-serif que compitan con Inter. JetBrains Mono es la excepción única y exclusiva para contenido técnico.", "section": "typography" },
-      { "name": "La Regla Sin Sombra en Reposo", "body": "Ninguna superficie tiene sombra por defecto. La elevación es una respuesta, no un estado basal. Excepción: la foto de perfil del hero, que es un punto focal estructural.", "section": "elevation" }
+      {
+        "name": "La Regla del Neón Intencional",
+        "body": "El resplandor violeta marca jerarquía, foco o interactividad: títulos display, acciones, chips, bordes de panel y estados hover. El cuerpo de texto y los párrafos largos no llevan glow.",
+        "section": "colors"
+      },
+      {
+        "name": "La Regla del Azul Residual",
+        "body": "El azul nunca es color de acción principal; solo aparece en profundidad ambiental y como token secundario. Si una acción se ve azul, está mal asignada.",
+        "section": "colors"
+      },
+      {
+        "name": "La Regla del Ámbar Testigo",
+        "body": "El ámbar solo aparece en fechas y metadata temporal. No se usa en botones, enlaces ni métricas de acento.",
+        "section": "colors"
+      },
+      {
+        "name": "La Regla del Píxel en la Cabecera",
+        "body": "Geist Pixel vive en el nombre del hero y en los títulos de sección; nunca en cuerpo, inputs, chips ni navegación.",
+        "section": "typography"
+      },
+      {
+        "name": "La Regla del Mono Legible",
+        "body": "Geist Mono es la voz de todo lo que se lee o se opera: cuerpo, listas, descripciones y controles. Las etiquetas funcionales no bajan de 0.7rem (11.2px).",
+        "section": "typography"
+      },
+      {
+        "name": "La Regla del Glow Funcional",
+        "body": "Cuanto más importante es la acción o el dato, más capa de glow recibe; el texto corrido queda limpio. Un glow sin rol de señal se elimina.",
+        "section": "elevation"
+      },
+      {
+        "name": "La Regla del Foco Visible",
+        "body": "Todo control lleva borde o glow al foco (outline violeta de 2px con offset 3px); nunca se elimina el indicador de teclado.",
+        "section": "elevation"
+      }
     ],
     "dos": [
-      "Usar Señal (azul) exclusivamente para elementos interactivos y números destacados.",
-      "Mantener contraste ≥ 4.5:1 en texto body y placeholder.",
-      "Usar text-wrap: balance en headings y text-wrap: pretty en párrafos largos.",
-      "Espaciar con ritmo: separaciones generosas entre secciones (6rem), compactas dentro de componentes (1rem).",
-      "Respetar el modo oscuro como lienzo principal y el claro como alternancia equivalente.",
-      "Usar translateY + shadow como respuesta a hover de tarjetas y botones."
+      "**Do** usar el violeta (#7c3aed / #a78bfa) como señal principal en acciones, enlaces, foco, valores y glow.",
+      "**Do** reservar Geist Pixel para el nombre del hero y los títulos de sección.",
+      "**Do** mantener Geist Mono en cuerpo, listas, formularios, chips y navegación.",
+      "**Do** aplicar el neón con capas y jerarquía: borde + glow de panel en reposo, glow más intenso en hover/foco.",
+      "**Do** conservar el ámbar únicamente en fechas y metadata.",
+      "**Do** mantener ambos temas con contraste AA y texto funcional ≥ 11.2px.",
+      "**Do** respetar prefers-reduced-motion y conservar el foco visible de teclado."
     ],
     "donts": [
-      "No usar gradient text (background-clip: text + gradiente). El hero name actual usa esta técnica y es una violación conocida del sistema. Reemplazar por color sólido Señal.",
-      "No usar side-stripe borders (borde izquierdo/derecho > 1px como acento decorativo).",
-      "No aplicar glassmorphism (backdrop-filter blur decorativo en superficies).",
-      "No usar sombras en superficies en reposo. La elevación se gana con la interacción.",
-      "No mezclar fuentes sans-serif. Inter es la única familia para texto proporcional.",
-      "No caer en layouts template: portfolios Bootstrap, themes prefabricados, secciones idénticas con icono + heading + texto.",
-      "No usar emojis como íconos principales donde corresponde SVG inline.",
-      "No superponer border: 1px solid + box-shadow con blur ≥ 16px en el mismo elemento.",
-      "No usar 'eyebrow' tracking uppercase repetido sobre cada sección."
+      "**Don't** volver al azul (#2563eb / #3b82f6) como color de acción principal; es solo profundidad residual.",
+      "**Don't** usar Inter, sans-serif de sistema ni una segunda familia display.",
+      "**Don't** poner glow en párrafos de lectura ni en textos largos.",
+      "**Don't** usar glassmorphism decorativo, sombras neutras suaves, linear-gradient en texto ni bordes laterales acentuados.",
+      "**Don't** usar esquinas de 12–16px, tarjetas apiladas con sombra ni layouts de template genérico.",
+      "**Don't** usar emojis como iconos de controles; usar SVG de trazo consistente.",
+      "**Don't** añadir scroll reveal, animaciones infinitas decorativas ni pulsos en puntos estáticos.",
+      "**Don't** inventar métricas, testimonios o skills; toda cifra debe venir del vault o del perfil confirmado."
     ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "557b430a5df08dbfa212b4142a2e21dae6729a9037c015d5bf0e9b7b3c0edda3"
   }
 }

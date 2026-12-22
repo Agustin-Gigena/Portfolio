@@ -13,8 +13,7 @@ function getPreferredTheme() {
 function setTheme(theme) {
     html.setAttribute('data-theme', theme);
     localStorage.setItem('theme', theme);
-    const icon = themeToggle.querySelector('.theme-toggle__icon');
-    icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+    themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
 }
 setTheme(getPreferredTheme());
 themeToggle.addEventListener('click', () => {
@@ -32,12 +31,14 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('nav-links');
 hamburger.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
+    const isOpen = navLinks.classList.toggle('active');
+    hamburger.setAttribute('aria-expanded', String(isOpen));
 });
 // Close menu on link click
 navLinks.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
         navLinks.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
     });
 });
 // ============================================
@@ -46,26 +47,6 @@ navLinks.querySelectorAll('a').forEach(link => {
 const navbar = document.getElementById('navbar');
 window.addEventListener('scroll', () => {
     navbar.classList.toggle('navbar--scrolled', window.scrollY > 50);
-});
-// ============================================
-// Scroll Reveal Animation
-// ============================================
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
-};
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.classList.add('revealed');
-        }
-        else {
-            entry.target.classList.remove('revealed');
-        }
-    });
-}, observerOptions);
-document.querySelectorAll('.reveal').forEach(el => {
-    observer.observe(el);
 });
 // ============================================
 // Active Nav Link on Scroll
