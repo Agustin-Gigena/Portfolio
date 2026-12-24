@@ -1085,6 +1085,25 @@ code, .skill-tag, .project-card__tag, .timeline__date {
     background: var(--bg-secondary);
 }
 
+.project-card--featured.project-card--banner {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas:
+        "image"
+        "name"
+        "desc"
+        "tags"
+        "link";
+}
+
+.project-card--featured.project-card--banner .project-card__image {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 1280 / 360;
+    border-right: 0;
+    border-bottom: 1px solid var(--neon-line);
+}
+
 .project-card__head {
     display: flex;
     align-items: center;

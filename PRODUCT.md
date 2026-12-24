@@ -18,7 +18,7 @@ Portfolio profesional de Agustin Gigena — desarrollador .NET Full Stack, con P
 
 .NET Full Stack como base, con Rust/Android (JumpVoice) y DevOps como diferenciadores.
 
-La evidencia es verificable fuera del sitio: 6+ años de experiencia independiente (desde 2020) y 2 años de trayectoria profesional en Alephoo (2024–presente), proyectos propios publicados en GitHub (JumpVoice con core portable en Rust y app Android, RugbyEngine con 50+ usuarios activos, features publicadas en GHCR) y responsabilidad sobre infraestructura AWS, CI/CD y cumplimiento ISO 27001.
+La evidencia es verificable fuera del sitio: 6+ años de experiencia independiente (desde 2020) y 2 años de trayectoria profesional en Alephoo (2024–presente), proyectos propios publicados en GitHub (JumpVoice con core portable en Rust y app Android, Clavely como secret broker para agentes de código, RugbyEngine con 50+ usuarios activos, features publicadas en GHCR) y responsabilidad sobre infraestructura AWS, CI/CD y cumplimiento ISO 27001.
 
 ## Operating Context
 
@@ -31,11 +31,11 @@ La evidencia es verificable fuera del sitio: 6+ años de experiencia independien
 ## Capabilities and Constraints
 
 - Sitio de una página con secciones: Hero, Sobre mí, Experiencia, Skills, Educación, Certificaciones, Proyectos y Contacto.
-- Proyectos presentados: JumpVoice, OpenCode Integration, RugbyEngine, GameOfLife, phpstan-rust y Dev Container Features (`git-extended`, `dotnet-tools`).
+- Proyectos presentados: JumpVoice, Clavely, OpenCode Integration, RugbyEngine, GameOfLife y phpstan-rust.
 - Capacidades bilingües ES/EN (atributos `data-es`/`data-en` y `data-src-es`/`data-src-en`), tema claro/oscuro y formulario de contacto sin backend propio.
 - Restricción de hosting estático: sin backend ni base de datos; cualquier funcionalidad dinámica depende de servicios externos o del navegador.
 - Restricción factual: no inventar ni exagerar habilidades, experiencia o métricas; lo que no está registrado en el vault no se publica.
-- La captura de JumpVoice se carga desde GitHub raw; si el recurso remoto falla, la imagen no se muestra.
+- Las capturas de JumpVoice y Clavely se cargan desde GitHub raw; si el recurso remoto falla, la imagen no se muestra.
 - El alcance de trabajo actual está centrado en el portfolio; no hay decisiones tomadas sobre futuros case studies, testimonios o contenido adicional.
 
 ## Brand Commitments
@@ -49,8 +49,9 @@ La evidencia es verificable fuera del sitio: 6+ años de experiencia independien
 
 ## Evidence on Hand
 
-- **GitHub público:** cuenta `Agustin-Gigena` con repositorios como JumpVoice, RugbyEngine, devcontainer-features, opencode-sidebar-web, GameOfLife, phpstan-rust y Portfolio.
+- **GitHub público:** cuenta `Agustin-Gigena` con repositorios como JumpVoice, Clavely, RugbyEngine, devcontainer-features, opencode-sidebar-web, GameOfLife, phpstan-rust y Portfolio.
 - **JumpVoice:** README y guías de uso ES/EN con capturas (`docs/assets/user-guide/01-onboarding.png` a `08-internet-p2p.png`), gráficos de Play Store ES/EN y especificación de diseño/planes de implementación.
+- **Clavely:** README, guía de usuario, skill para agentes y banner SVG (`assets/banner.svg`) en el repositorio público.
 - **Assets del sitio:** `img/profile.png`, `img/certificado-iso27001.png`, `img/og-image.png`, `img/favicon.svg`.
 - **Vault de conocimiento:** `obsidian/Portfolio/` con notas de conocimientos, experiencia (Alephoo y Desarrollo Independiente), formación, certificaciones y proyectos.
 - **Ausencias a respetar:** no hay testimonios de clientes, case studies formales ni métricas de tráfico; no fabricarlos.

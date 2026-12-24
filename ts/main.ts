@@ -1,18 +1,35 @@
+(() => {
 // ============================================
 // Theme Toggle
 // ============================================
 const themeToggle = document.getElementById('theme-toggle') as HTMLButtonElement;
 const html = document.documentElement;
 
+function readStoredTheme(): string | null {
+    try {
+        return localStorage.getItem('theme');
+    } catch {
+        return null;
+    }
+}
+
+function storeTheme(theme: string): void {
+    try {
+        localStorage.setItem('theme', theme);
+    } catch {
+        // Storage can be blocked (private mode / privacy settings); apply in memory.
+    }
+}
+
 function getPreferredTheme(): string {
-    const saved = localStorage.getItem('theme');
+    const saved = readStoredTheme();
     if (saved) return saved;
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
 function setTheme(theme: string): void {
     html.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
+    storeTheme(theme);
     themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
 }
 
@@ -24,7 +41,7 @@ themeToggle.addEventListener('click', () => {
 });
 
 window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-    if (!localStorage.getItem('theme')) {
+    if (!readStoredTheme()) {
         setTheme(e.matches ? 'dark' : 'light');
     }
 });
@@ -165,3 +182,4 @@ function fallbackMailto(name: string, email: string, message: string): void {
     const body = encodeURIComponent(`Nombre: ${name}\nEmail: ${email}\n\n${message}`);
     window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
 }
+})();
