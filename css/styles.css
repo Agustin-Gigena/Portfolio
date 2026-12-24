@@ -1386,10 +1386,15 @@ code, .skill-tag, .project-card__tag, .timeline__date {
     box-shadow: var(--glow-accent);
 }
 
-.contact__link--sponsor .contact__link-icon {
-    border-color: var(--sponsor-line);
+.contact__link--sponsor .contact__link-label {
     color: var(--sponsor);
-    box-shadow: 0 0 8px var(--sponsor-soft);
+    text-shadow: 0 0 8px var(--sponsor-line);
+}
+
+.contact__link--sponsor .contact__link-icon {
+    border-color: var(--sponsor);
+    color: var(--sponsor);
+    box-shadow: 0 0 8px var(--sponsor-line), 0 0 18px var(--sponsor-soft);
 }
 
 .contact__link--sponsor .contact__link-icon svg {
@@ -1406,9 +1411,6 @@ code, .skill-tag, .project-card__tag, .timeline__date {
     box-shadow: 0 0 8px var(--sponsor-line), 0 0 20px var(--sponsor-soft);
 }
 
-.contact__link--sponsor:hover .contact__link-label {
-    color: var(--sponsor);
-}
 
 .contact__link-icon svg {
     width: 16px;
