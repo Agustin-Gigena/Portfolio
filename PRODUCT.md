@@ -31,7 +31,7 @@ La evidencia es verificable fuera del sitio: 6+ años de experiencia independien
 ## Capabilities and Constraints
 
 - Sitio de una página con secciones: Hero, Sobre mí, Experiencia, Skills, Educación, Certificaciones, Proyectos y Contacto.
-- Proyectos presentados: JumpVoice, Clavely, RugbyEngine y GameOfLife.
+- Proyectos presentados: JumpVoice, Clavely, RugbyEngine, GameOfLife y devcontainer-features; colaboraciones en terceros en una subsección separada.
 - Capacidades bilingües ES/EN (atributos `data-es`/`data-en` y `data-src-es`/`data-src-en`), tema claro/oscuro y formulario de contacto sin backend propio.
 - Restricción de hosting estático: sin backend ni base de datos; cualquier funcionalidad dinámica depende de servicios externos o del navegador.
 - Restricción factual: no inventar ni exagerar habilidades, experiencia o métricas; lo que no está registrado en el vault no se publica.
