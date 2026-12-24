@@ -81,6 +81,9 @@
     --glow-chip: 0 0 6px rgba(124, 58, 237, 0.1);
     --glow-nav: 0 2px 18px rgba(124, 58, 237, 0.1);
     --glow-filter: drop-shadow(0 0 4px rgba(124, 58, 237, 0.32));
+    --sponsor: #bf3989;
+    --sponsor-line: rgba(191, 57, 137, 0.45);
+    --sponsor-soft: rgba(191, 57, 137, 0.08);
     --success: #15803d;
     --error: #b91c1c;
     --font-pixel: "Geist Pixel", "Geist Mono", ui-monospace, monospace;
@@ -131,6 +134,9 @@
     --glow-chip: 0 0 8px rgba(139, 92, 246, 0.26), inset 0 0 8px rgba(139, 92, 246, 0.18);
     --glow-nav: 0 4px 24px rgba(139, 92, 246, 0.22);
     --glow-filter: drop-shadow(0 0 5px rgba(167, 139, 250, 0.75));
+    --sponsor: #ea4aaa;
+    --sponsor-line: rgba(234, 74, 170, 0.58);
+    --sponsor-soft: rgba(234, 74, 170, 0.14);
     --success: #4ade80;
     --error: #fca5a5;
 }
@@ -1378,6 +1384,30 @@ code, .skill-tag, .project-card__tag, .timeline__date {
 .contact__link:hover .contact__link-icon {
     border-color: var(--accent);
     box-shadow: var(--glow-accent);
+}
+
+.contact__link--sponsor .contact__link-icon {
+    border-color: var(--sponsor-line);
+    color: var(--sponsor);
+    box-shadow: 0 0 8px var(--sponsor-soft);
+}
+
+.contact__link--sponsor .contact__link-icon svg {
+    filter: drop-shadow(0 0 4px var(--sponsor-line));
+}
+
+.contact__link--sponsor:hover {
+    background: var(--sponsor-soft);
+    box-shadow: inset 0 0 24px var(--sponsor-soft);
+}
+
+.contact__link--sponsor:hover .contact__link-icon {
+    border-color: var(--sponsor);
+    box-shadow: 0 0 8px var(--sponsor-line), 0 0 20px var(--sponsor-soft);
+}
+
+.contact__link--sponsor:hover .contact__link-label {
+    color: var(--sponsor);
 }
 
 .contact__link-icon svg {
