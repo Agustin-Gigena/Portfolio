@@ -31,7 +31,7 @@ La evidencia es verificable fuera del sitio: 6+ años de experiencia independien
 ## Capabilities and Constraints
 
 - Sitio de una página con secciones: Hero, Sobre mí, Experiencia, Skills, Educación, Certificaciones, Proyectos y Contacto.
-- Proyectos presentados: JumpVoice, Clavely, OpenCode Integration, RugbyEngine, GameOfLife y phpstan-rust.
+- Proyectos presentados: JumpVoice, Clavely, RugbyEngine y GameOfLife.
 - Capacidades bilingües ES/EN (atributos `data-es`/`data-en` y `data-src-es`/`data-src-en`), tema claro/oscuro y formulario de contacto sin backend propio.
 - Restricción de hosting estático: sin backend ni base de datos; cualquier funcionalidad dinámica depende de servicios externos o del navegador.
 - Restricción factual: no inventar ni exagerar habilidades, experiencia o métricas; lo que no está registrado en el vault no se publica.
@@ -49,7 +49,7 @@ La evidencia es verificable fuera del sitio: 6+ años de experiencia independien
 
 ## Evidence on Hand
 
-- **GitHub público:** cuenta `Agustin-Gigena` con repositorios como JumpVoice, Clavely, RugbyEngine, devcontainer-features, opencode-sidebar-web, GameOfLife, phpstan-rust y Portfolio.
+- **GitHub público:** cuenta `Agustin-Gigena` con repositorios como JumpVoice, Clavely, RugbyEngine, devcontainer-features, GameOfLife y Portfolio.
 - **JumpVoice:** README y guías de uso ES/EN con capturas (`docs/assets/user-guide/01-onboarding.png` a `08-internet-p2p.png`), gráficos de Play Store ES/EN y especificación de diseño/planes de implementación.
 - **Clavely:** README, guía de usuario, skill para agentes y banner SVG (`assets/banner.svg`) en el repositorio público.
 - **Assets del sitio:** `img/profile.png`, `img/certificado-iso27001.png`, `img/og-image.png`, `img/favicon.svg`.
