@@ -1254,6 +1254,10 @@ code, .skill-tag, .project-card__tag, .timeline__date {
     background: linear-gradient(90deg, var(--sponsor-line), transparent);
 }
 
+.collab-card + .collab-card {
+    margin-top: 1rem;
+}
+
 .collab-card {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
