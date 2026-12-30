@@ -1195,6 +1195,24 @@ code, .skill-tag, .project-card__tag, .timeline__date {
     text-shadow: 0 0 8px var(--accent-line);
 }
 
+.project-card__links {
+    grid-area: link;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.25rem;
+    margin: 0 1.25rem;
+    padding: 0.9rem 0 1.15rem;
+    border-top: 1px solid var(--border);
+}
+
+.project-card--featured .project-card__links .project-card__link {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    border-top: 0;
+}
+
 .project-card--featured .project-card__link {
     grid-area: link;
     width: auto;
@@ -1843,6 +1861,11 @@ code, .skill-tag, .project-card__tag, .timeline__date {
     }
 
     .project-card--featured .project-card__link {
+        margin: 0 1.1rem;
+        padding: 0.85rem 0 1.1rem;
+    }
+
+    .project-card__links {
         margin: 0 1.1rem;
         padding: 0.85rem 0 1.1rem;
     }
